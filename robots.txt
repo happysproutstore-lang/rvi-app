@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://happysproutstore-lang.github.io/rvi-app/sitemap.xml
